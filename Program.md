@@ -1,6 +1,6 @@
 Here is the program of the hackathon week:
 
-
+- [Sunday](#sunday-sep-29)
 
 ## Sunday, Sep. 29
 
