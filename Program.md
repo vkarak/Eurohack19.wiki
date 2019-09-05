@@ -1,6 +1,12 @@
 Here is the program of the hackathon week:
 
-- [Sunday](#sunday)
+- [Sunday, Sep. 29](#sunday-sep-29)
+- [Monday, Sep. 30](#sunday-sep-30)
+- [Tuesday, Oct. 1](#tuesday-oct-1)
+- [Wednesday, Oct. 2](#wednesday-oct-1)
+- [Thursday, Oct. 3](#thursday-oct-1)
+- [Friday, Oct. 4](#friday-oct-1)
+
 
 ## Sunday, Sep. 29
 
