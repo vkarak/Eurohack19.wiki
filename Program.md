@@ -1,7 +1,7 @@
 Here is the program of the hackathon week:
 
 - [Sunday, Sep. 29](#sunday-sep-29)
-- [Monday, Sep. 30](#sunday-sep-30)
+- [Monday, Sep. 30](#monday-sep-30)
 - [Tuesday, Oct. 1](#tuesday-oct-1)
 - [Wednesday, Oct. 2](#wednesday-oct-1)
 - [Thursday, Oct. 3](#thursday-oct-1)
@@ -26,7 +26,7 @@ Here is the program of the hackathon week:
 | **13:30-18:00** | Team activity                                             |
 | **19:00**       | Dinner (on your own)                                      |
 
-## Tue, Oct. 1
+## Tuesday, Oct. 1
 
 | Time slot       |                                                           |
 |-----------------|-----------------------------------------------------------|
@@ -38,7 +38,7 @@ Here is the program of the hackathon week:
 | **13:30-18:00** | Team activity                                             |
 | **19:00**       | Dinner (on your own)                                      |
 
-## Wed, Oct. 2
+## Wednesday, Oct. 2
 
 | Time slot       |                                                           |
 |-----------------|-----------------------------------------------------------|
@@ -49,7 +49,7 @@ Here is the program of the hackathon week:
 | **19:00**       | Dinner (on your own)                                      |
 
 
-## Thu, Oct. 3
+## Thursday, Oct. 3
 
 | Time slot       |                                                           |
 |-----------------|-----------------------------------------------------------|
@@ -60,7 +60,7 @@ Here is the program of the hackathon week:
 | **13:30-18:00** | Team activity                                             |
 | **19:00**       | Eurohack19 Dinner @ Pizzeria Verace (sponsored by NVIDIA) |
 
-## Fri, Oct. 4
+## Friday, Oct. 4
 
 | Time slot       |                                                           |
 |-----------------|-----------------------------------------------------------|
