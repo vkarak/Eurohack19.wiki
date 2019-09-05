@@ -1,5 +1,7 @@
 Here is the program of the hackathon week:
 
+
+
 ## Sunday, Sep. 29
 
 | Time slot   |                                                                                                   |
@@ -8,12 +10,59 @@ Here is the program of the hackathon week:
 
 ## Monday, Sep. 30
 
-| Time slot   |                                                           |
-|-------------|-----------------------------------------------------------|
-| 08:45-09:45 | Mentor breakfast and game-plan discussions (mentors only) |
-| 09:30-10:00 | Registration for all participants                         |
-| 10:00-10:15 | Opening for all participants                              |
-| 10:15-12:30 | Team activity                                             |
-| 12:30-13:30 | Lunch                                                     |
-| 13:30-18:00 | Team activity                                             |
-| 19:00       | Dinner (on your own)                                      |
+| Time slot       |                                                           |
+|-----------------|-----------------------------------------------------------|
+| **08:45-09:45** | Mentor breakfast and game-plan discussions (mentors only) |
+| **09:30-10:00** | Registration for all participants                         |
+| **10:00-10:15** | Opening for all participants                              |
+| **10:15-12:30** | Team activity                                             |
+| **12:30-13:30** | Lunch                                                     |
+| **13:30-18:00** | Team activity                                             |
+| **19:00**       | Dinner (on your own)                                      |
+
+## Tue, Oct. 1
+
+| Time slot       |                                                           |
+|-----------------|-----------------------------------------------------------|
+| **08:45-08:50** | Announcements                                             |
+| **08:50-10:30** | Team activity                                             |
+| **10:30-10:40** | Group photo                                               |
+| **10:40-12:30** | Scrum                                                     |
+| **12:30-13:30** | Lunch                                                     |
+| **13:30-18:00** | Team activity                                             |
+| **19:00**       | Dinner (on your own)                                      |
+
+## Wed, Oct. 2
+
+| Time slot       |                                                           |
+|-----------------|-----------------------------------------------------------|
+| **08:45-08:50** | Announcements                                             |
+| **08:50-12:30** | Team activity                                             |
+| **12:30-13:30** | Lunch                                                     |
+| **13:30-18:00** | Team activity                                             |
+| **19:00**       | Dinner (on your own)                                      |
+
+
+## Thu, Oct. 3
+
+| Time slot       |                                                           |
+|-----------------|-----------------------------------------------------------|
+| **08:45-08:50** | Announcements                                             |
+| **08:50-10:50** | Team activity                                             |
+| **10:50-12:30** | Scrum                                                     |
+| **12:30-13:30** | Lunch                                                     |
+| **13:30-18:00** | Team activity                                             |
+| **19:00**       | Eurohack19 Dinner @ Pizzeria Verace (sponsored by NVIDIA) |
+
+## Fri, Oct. 4
+
+| Time slot       |                                                           |
+|-----------------|-----------------------------------------------------------|
+| **08:45-08:50** | Announcements                                             |
+| **08:50-12:30** | Team activity                                             |
+| **12:30-13:30** | Lunch                                                     |
+| **13:30-15:30** | Final presentations                                       |
+| **15:30-15:45** | Closing remarks                                           |
+
+
+
