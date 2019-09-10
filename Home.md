@@ -106,3 +106,5 @@ Our MFRMTR algorithm for our benchmark problem for the Hackathon has been tested
 Release version 1.0 of VeloxChem encompasses response theory simulations of general linear (one-photon) electronic spectroscopies at the level of Hartree-Fock and Kohn-Sham DFT employing standard localized Gaussian basis sets ranging up to angular momentum l=4 (g-functions). In the case of DFT, a set of standard exchange--correlation functionals are provided in the categories of pure, GGA, hybrid, long-range corrected, and short-range corrected.
 
 - Final presentation [[pdf]()]
+
+# Group Photo
