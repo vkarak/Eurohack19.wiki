@@ -8,6 +8,16 @@ Eurohack19 has a dedicated [Slack](http://eurohack19.slack.com) workspace where 
 
 # The Teams
 
+- [BRAIMMU](#braimmu)
+- [deal-on-gpu](#deal-on-gpu)
+- [KTH-Nek5000](#kth-nek5000)
+- [Météo-France](#meteo-france)
+- [Octo-Tiger](#octo-tiger)
+- [Octopus](#octopus)
+- [The ICONics](#the-iconics)
+- [Utopia](#utopia)
+- [VeloxChem](#veloxchem)
+
 ## BRAIMMU
 
 The code simulates the immune system of the brain during the course of Alzheimer's disease. It uses an equation-based model for simulating the interaction among multiple aspects of the brain, including the neural activity, brain immune system, and the fibrillization and propagation of prion-like proteins. The method comprises a set of partial differential equations with the boundary and initial conditions taken from MRI data. The current version of the code is able to model immune cell chemotaxis, diffusion of macromolecules in the brain, and the neuronal death.
