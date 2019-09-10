@@ -11,7 +11,7 @@ Eurohack19 has a dedicated [Slack](http://eurohack19.slack.com) workspace where 
 - [BRAIMMU](#braimmu)
 - [deal-on-gpu](#deal-on-gpu)
 - [KTH-Nek5000](#kth-nek5000)
-- [Météo-France](#meteo-france)
+- [Météo-France](#météo-france)
 - [Octo-Tiger](#octo-tiger)
 - [Octopus](#octopus)
 - [The ICONics](#the-iconics)
