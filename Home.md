@@ -6,6 +6,32 @@ This page contains material for the EuroHack19 GPU Hackathon, held from Sep. 30 
 
 Eurohack19 has a dedicated [Slack](http://eurohack19.slack.com) workspace where we are going to share comments, material etc. during the hackathon. Each team will also have its own slack channel for coordinating. Please make sure to register to the workspace! If you don't have received an invitation, please let me know asap.
 
+# Presentations
+
+The teams are expected to do an initial and a final short presentations during the hackathon. Here are more details:
+
+## Initial Presentation (Tue, Oct. 1)
+
+- Send (maximum) 1 paragraph abstract to SLACK general channel (we will use this to update the application descriptions here).
+- Presentation should be maximum 10 minutes total.
+- 2-minute overview of the application (without mathematics!!)
+- GPU porting approach.
+- Current status: obstacles you encountered, lessons that you would like to share.
+- Plan for next 3 days
+
+## Final Presentation (Fri, Oct. 4)
+
+Suggested content for final presentation:
+
+- Maximum 12 minutes total
+- 1-minute repeat summary of application
+- Explain the starting point (e.g., CPU-code compiled with PGI, CCE)
+- Steps you made porting the code to GPU (e.g., which components ported)
+- Speedup (or -down) if possible (1-2 slides...)
+- Candid feedback about your experiences, with the GPU paradigms, compilers, tools. Suggestions on how to improve the process (e.g., changes to paradigm "XXX would really help us", better documentation, etc.)
+- Any general comments about EuroHack....
+- We need a copy of your presentation to place in this page.
+
 # The Teams
 
 - [BRAIMMU](#braimmu)
