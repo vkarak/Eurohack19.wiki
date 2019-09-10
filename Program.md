@@ -12,7 +12,7 @@ Here is the program of the hackathon week:
 
 | Time slot   |                                                                                                   |
 |-------------|---------------------------------------------------------------------------------------------------|
-| 16:30-18:30 | Informal ice-breaker @ Ristorante Beirut (not sponsored), Via Guisan 14, Lugano, 6900 Switzerland |
+| 17:30-19:30 | Informal ice-breaker @ Ristorante Beirut (not sponsored), Via Guisan 14, Lugano, 6900 Switzerland |
 
 ## Monday, Sep. 30
 
