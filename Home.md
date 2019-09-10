@@ -5,3 +5,68 @@ This page contains material for the EuroHack19 GPU Hackathon, held from Sep. 30 
 # Slack workspace
 
 Eurohack19 has a dedicated [Slack](http://eurohack19.slack.com) workspace where we are going to share comments, material etc. during the hackathon. Each team will also have its own slack channel for coordinating. Please make sure to register to the workspace! If you don't have received an invitation, please let me know asap.
+
+# The Teams
+
+## BRAIMMU
+
+The code simulates the immune system of the brain during the course of Alzheimer's disease. It uses an equation-based model for simulating the interaction among multiple aspects of the brain, including the neural activity, brain immune system, and the fibrillization and propagation of prion-like proteins. The method comprises a set of partial differential equations with the boundary and initial conditions taken from MRI data. The current version of the code is able to model immune cell chemotaxis, diffusion of macromolecules in the brain, and the neuronal death.
+
+- Final presentation [[pdf]()]
+
+## deal-on-gpu
+
+Our group is active on high-order matrix-free finite element methods. We are especially interested in applications in computational fluid dynamics with incompressible flows. For this model, splitting methods are state-of-the-art time integrators. Run times are dominated by solving a pressure Poisson equation and some Helmholtz-like equation in the velocity. For the former, a mix of arithmetic and communication latency are usually the bottlenecks, and while the later is usually memory-bandwidth limited. The solver is based on the deal.II finite element library.
+
+- Final presentation [[pdf]()]
+
+## KTH-Nek5000
+
+Nek5000 is an open-source code for the simulation of incompressible flow, including low-Mach number approximation. Nek5000 is widely used in a broad range of applications, including the study of thermal hydraulics in nuclear reactor cores, the modeling of ocean currents and the simulation of combustion in mechanical engines.
+
+- Final presentation [[pdf]()]
+
+## Météo-France
+
+Our application forecasts the weather. It features both a global and a regional model sharing the same dynamical core and the same physical parameterizations when possible. This software is used by many operational centers in Europe and northern Africa, including ECMWF where it is labeled as IFS, and Météo-France where the global model is known as ARPEGE and the regional model is named AROME.
+
+- Final presentation [[pdf]()]
+
+## Octo-Tiger
+
+Octo-Tiger evolves the equations of self-gravitating hydrodynamic
+fluids using a fully three dimensional AMR grid. It is tailored to the
+modeling of interacting binary star systems. Octo-Tiger is able to provide much higher
+resolution than the SPH codes typically used to study binary star
+systems. We expect, once it is fully optimized and once we add
+additional physics, that it will become the finite volume code of choice
+for modeling interacting binary systems in the Newtonian limit.
+
+- Final presentation [[pdf]()]
+
+## Octopus
+
+Octopus is a pseudopotential real-space package aimed at the simulation of the electron-ion dynamics of one-, two-, and three-dimensional systems subject to time-dependent electromagnetic fields. The program is based on time-dependent density-functional theory (TDDFT) in the Kohn-Sham scheme. All quantities are expanded in a regular mesh in real space, and the simulations are performed in real time. The program has been successfully used to calculate linear and non-linear absorption spectra, harmonic spectra, laser induced fragmentation, etc. of a variety of systems, including solids.
+
+- Final presentation [[pdf]()]
+
+## The ICONics
+
+ICON-A is a general circulation model which includes a non-hydrostatic dynamical core (i.e., solver of the fully compressible 3D Euler equations) and numerous physical parameterizations (radiation, turbulence, graupel microphysics, and a land parameterization scheme).
+
+- Final presentation [[pdf]()]
+
+## Utopia
+
+Parallel non-linear multilevel solution strategies for finite elements.
+The library Utopia runs on CPU and partially on GPU.
+The current CPU implementation has been tested up to 4046 process on CSCS' Piz Daint.
+Our MFRMTR algorithm for our benchmark problem for the Hackathon has been tested with up to 320 processes
+
+- Final presentation [[pdf]()]
+
+## VeloxChem
+
+Release version 1.0 of VeloxChem encompasses response theory simulations of general linear (one-photon) electronic spectroscopies at the level of Hartree-Fock and Kohn-Sham DFT employing standard localized Gaussian basis sets ranging up to angular momentum l=4 (g-functions). In the case of DFT, a set of standard exchange--correlation functionals are provided in the categories of pure, GGA, hybrid, long-range corrected, and short-range corrected.
+
+- Final presentation [[pdf]()]
