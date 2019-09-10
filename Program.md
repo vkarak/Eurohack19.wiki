@@ -31,9 +31,9 @@ Here is the program of the hackathon week:
 | Time slot       |                                                           |
 |-----------------|-----------------------------------------------------------|
 | **08:45-08:50** | Announcements                                             |
-| **08:50-10:30** | Team activity                                             |
-| **10:30-10:40** | Group photo                                               |
-| **10:40-12:30** | Scrum                                                     |
+| **08:50-10:50** | Team activity                                             |
+| **10:50-11:00** | Group photo                                               |
+| **11:00-12:30** | Scrum (initial presentation)                              |
 | **12:30-13:30** | Lunch                                                     |
 | **13:30-18:00** | Team activity                                             |
 | **19:00**       | Dinner (on your own)                                      |
@@ -54,8 +54,8 @@ Here is the program of the hackathon week:
 | Time slot       |                                                           |
 |-----------------|-----------------------------------------------------------|
 | **08:45-08:50** | Announcements                                             |
-| **08:50-10:50** | Team activity                                             |
-| **10:50-12:30** | Scrum                                                     |
+| **08:50-11:15** | Team activity                                             |
+| **11:15-12:30** | Scrum                                                     |
 | **12:30-13:30** | Lunch                                                     |
 | **13:30-18:00** | Team activity                                             |
 | **19:00**       | Eurohack19 Dinner @ Pizzeria Verace (sponsored by NVIDIA) |
