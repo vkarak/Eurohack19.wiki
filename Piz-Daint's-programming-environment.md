@@ -25,7 +25,7 @@ ssh -Y daint
 
 Having logged in to Daint, you will have a default basic environment and directories in 3 file systems which you can access as `$HOME`, `$PROJECT` and `$SCRATCH`. `$PROJECT` is mounted read-only from the compute nodes. You may use this for installing dependencies of your project that do not fill in your `$HOME`.
 
-The high-performance filesystem (Lustre) on Daint is `$SCRATCH`. There is no size quota there, but you are allowed up to 1M i-nodes (file and directory entries). The storage there is volatile and files will be automatically deleted if not accessed within a month. It is advised to run your experiments and tests from `$SCRATCH`.
+The high-performance filesystem (Lustre) on Daint is `$SCRATCH`. There is no size quota there, but you are allowed up to 1M i-nodes (file and directory entries). The storage there is volatile and files will be automatically deleted if not accessed within a month. It is advised to run your experiments and tests from `$SCRATCH`. More information for the filesystems can be found [here](https://user.cscs.ch/storage/file_systems/).
 
 CSCS uses the `module` command to change your programming environment. If you issue the command `module list` you will see your currently loaded modules. If you issue the command `module avail` you see all of the available modules that you can load. If you want to load a module then issue the command `module load <modulename>`.
 
@@ -145,3 +145,7 @@ export OMP_NUM_THREADS=12
 
 srun -n 4 -c 12 ./ompexe1
 ```
+
+# Further resources
+
+- It's strongly advisable to have a look at our [User Portal](https://user.cscs.ch/), which has more details and up to date information on how to "use" Piz Daint.
