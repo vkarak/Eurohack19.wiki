@@ -1,6 +1,6 @@
 ## nvprof: mpi+cuda
 
-* Load the [modulefiles](nvprof.md)
+* Load the [modulefiles](https://github.com/vkarak/Eurohack19/wiki/nvprof)
 * Compile and link your code with cuda
 * Add nvprof to your jobscript
 
