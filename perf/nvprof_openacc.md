@@ -48,5 +48,4 @@ No API activities were profiled.
 
 > Menu -> Import
 
-![Getting Started](img/nvprof_openacc.png)
-
+![Getting Started](https://raw.githubusercontent.com/wiki/vkarak/Eurohack19/perf/img/nvprof_openacc.png)

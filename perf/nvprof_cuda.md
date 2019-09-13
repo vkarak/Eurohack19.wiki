@@ -46,5 +46,4 @@ nvprof -i nvprof.nid03508.11812.0.0
 
 > Menu -> Import
 
-![Getting Started](img/nvprof_cuda.png)
-
+![Getting Started](https://raw.githubusercontent.com/wiki/vkarak/Eurohack19/perf/img/nvprof_cuda.png)
