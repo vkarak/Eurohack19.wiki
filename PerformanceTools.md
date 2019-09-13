@@ -33,6 +33,7 @@ or read further:
 
 <details><summary>nvprof with mpi+cuda</summary>
 <p>
+
 * Load the [modulefiles](https://github.com/vkarak/Eurohack19/wiki/nvprof)
 * Compile and link your code with cuda
 * Add nvprof to your jobscript
@@ -87,6 +88,7 @@ nvprof -i nvprof.nid03508.11812.0.0
 
 <details><summary>nvprof with mpi+openacc</summary>
 <p>
+
 * Load the [modulefiles](https://github.com/vkarak/Eurohack19/wiki/nvprof)
 * Compile and link your code with pgi and openacc
 * Add nvprof to your jobscript
@@ -173,6 +175,7 @@ By default, this option disables the summary output.
 
 <details><summary>PGI_ACC_TIME with mpi+openacc</summary>
 <p>
+
 * Load the modulefiles
 * Compile and link your code with pgi and openacc
 * separate the performance data into 1 file per mpi rank by using a wrapper script:
@@ -224,6 +227,7 @@ density.hpp
 
 <details><summary>PGI_ACC_NOTIFY with mpi+openacc</summary>
 <p>
+
 * Load the modulefiles
 * Compile and link your code with pgi and openacc
 * separate the performance data into 1 file per mpi rank by using a wrapper script:
