@@ -276,3 +276,12 @@ etc...
 </details>
 
 
+[//]: # (--- COMPUTE_PROFILE)
+
+<details><summary>COMPUTE_PROFILE</summary>
+<p>
+
+COMPUTE_PROFILE support has been dropped.
+</p>
+</details>
+
