@@ -1,4 +1,4 @@
-## nvprof: mpi+openacc
+# nvprof: mpi+openacc
 
 * Load the [modulefiles](https://github.com/vkarak/Eurohack19/wiki/nvprof)
 * Compile and link your code with pgi and openacc
