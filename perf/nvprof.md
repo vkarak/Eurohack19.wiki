@@ -15,8 +15,8 @@ nvprof -V
 ```
 
 For further information, read further:
-* [nvprof with MPI+CUDA](nvprof_cuda.md)
-* [nvprof with MPI+OPENACC](nvprof_openacc.md)
+* [nvprof with MPI+CUDA](https://github.com/vkarak/Eurohack19/wiki/nvprof_cuda)
+* [nvprof with MPI+OPENACC](https://github.com/vkarak/Eurohack19/wiki/nvprof_openacc)
 
 or check the documentation: 
 * [user.cscs.ch](https://user.cscs.ch/computing/analysis/nvidia/#profiling) 
