@@ -70,5 +70,3 @@ Here is the program of the hackathon week:
 | **13:30-15:30** | Final presentations                                       |
 | **15:30-15:45** | Closing remarks                                           |
 
-
-
