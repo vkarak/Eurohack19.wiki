@@ -170,7 +170,7 @@ By default, this option disables the summary output.
 </p>
 </details>
 
-
+# Other tools
 
 [//]: # (--- pgi_acctime_openacc)
 
@@ -284,4 +284,80 @@ etc...
 COMPUTE_PROFILE support has been dropped.
 </p>
 </details>
+
+
+[//]: # (--- VAMPIR)
+
+<details><summary>Score-P and Vampir</summary>
+<p>
+
+# Score-P and Vampir
+
+* Score-P is a performance tool developed by the
+[VI-HPS](http://www.vi-hps.org/tools/) Institute (Virtual Institute for High
+Productivity Supercomputing). Vampir is a performance visualizer.
+
+For further information check the documentation: 
+* [user.cscs.ch](https://user.cscs.ch/computing/analysis/vihps/)
+* [hands_on](https://www.vi-hps.org/cms/upload/material/tw15/CUDA_Hands_On.pdf)
+
+or read further:
+
+[//]: # (--- NVPROF CUDA+MPI)
+
+<details><summary>Score-P/Vampir with mpi+cuda</summary>
+<p>
+
+To use Score-P with your cuda code on _Piz Daint_:
+* Load the modulefiles (_Score-P/4.0-CrayGNU-18.08-cuda-9.1_)
+* Compile and link your code with the tool (add scorep before the Cray compiler wrapper)
+* Add the following variables to your jobscript:
+
+```
+export SCOREP_ENABLE_PROFILING=false
+export SCOREP_ENABLE_TRACING=true
+export SCOREP_CUDA_ENABLE=yes
+```
+
+More details with:
+
+```
+scorep-info config-vars --full 
+```
+
+* Graphical report with vampir (requires X11 or VNC or scp):
+
+![Getting Started](https://raw.githubusercontent.com/wiki/vkarak/Eurohack19/perf/img/vampir_cuda.png)
+
+</p></details>
+
+[//]: # (--- NVPROF CUDA+OPENACC)
+
+<details><summary>Score-P/Vampir with mpi+openacc</summary>
+<p>
+
+To use Score-P with your cuda code on _Piz Daint_:
+* Load the modulefiles (_Score-P/4.0-CrayGNU-18.08-cuda-9.1_)
+* Compile and link your code with the tool (add scorep before the Cray compiler wrapper)
+* Add the following variables to your jobscript:
+
+```
+export SCOREP_ENABLE_PROFILING=false
+export SCOREP_ENABLE_TRACING=true
+export SCOREP_CUDA_ENABLE=yes
+```
+
+More details with:
+
+```
+scorep-info config-vars --full 
+```
+
+* Graphical report with vampir (requires X11 or VNC or scp):
+
+![Getting Started](https://raw.githubusercontent.com/wiki/vkarak/Eurohack19/perf/img/vampir_cuda.png)
+
+</p></details>
+
+</p></details>
 
