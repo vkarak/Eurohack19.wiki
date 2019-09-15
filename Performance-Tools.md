@@ -331,33 +331,5 @@ scorep-info config-vars --full
 
 </p></details>
 
-[//]: # (--- NVPROF CUDA+OPENACC)
-
-<details><summary>Score-P/Vampir with mpi+openacc</summary>
-<p>
-
-To use Score-P with your cuda code on _Piz Daint_:
-* Load the modulefiles (_Score-P/4.0-CrayGNU-18.08-cuda-9.1_)
-* Compile and link your code with the tool (add scorep before the Cray compiler wrapper)
-* Add the following variables to your jobscript:
-
-```
-export SCOREP_ENABLE_PROFILING=false
-export SCOREP_ENABLE_TRACING=true
-export SCOREP_CUDA_ENABLE=yes
-```
-
-More details with:
-
-```
-scorep-info config-vars --full 
-```
-
-* Graphical report with vampir (requires X11 or VNC or scp):
-
-![Getting Started](https://raw.githubusercontent.com/wiki/vkarak/Eurohack19/perf/img/vampir_cuda.png)
-
-</p></details>
-
 </p></details>
 
