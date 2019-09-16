@@ -48,10 +48,10 @@ In order to compile codes you will need to select a programming environment for 
 * Intel: `PrgEnv-intel`
 * GNU: `PrgEnv-gnu`
 
-There are two OpenACC-capable compilers: Cray CCE and NVIDIA PGI (the PrgEnv-cray environment is loaded by default). It is important for the hackathon to use the latest compiler version which is generally NOT the default. Swap to the latest configuration of any programming environment (cray, gnu, intel, pgi) with
+There are two OpenACC-capable compilers: Cray CCE and NVIDIA PGI (the PrgEnv-cray environment is loaded by default). It is important for the hackathon to use the latest compiler version which is generally NOT the default. Load the latest configuration of any programming environment (cray, gnu, intel, pgi) with
 
 ```
-module switch cdt cdt/19.08
+module load cdt/19.08
 ```
 
 If you are working with the PGI compiler, one would first have to change the environment:
@@ -60,9 +60,9 @@ If you are working with the PGI compiler, one would first have to change the env
 module switch PrgEnv-cray PrgEnv-pgi
 ```
 
-If you don't load a specific CDT version, the default PGI compiler is 18.5. The latest CDT offers the quite recent 19.5 version.
+If you don't load a specific CDT version, the default PGI compiler is 18.5. The latest CDT offers the 19.5 version.
 
-> NOTE: If you are using a non-default `cdt` environment, you should do the following after loading your modules:
+> NOTE: If you load a `cdt` environment, you should do the following after loading your modules:
 > ```
 > export LD_LIBRARY_PATH=$CRAY_LD_LIBRARY_PATH:$LD_LIBRARY_PATH
 > ```
