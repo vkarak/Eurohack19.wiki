@@ -104,7 +104,9 @@ When you have finished your practical you should exit the `salloc` session by ty
 
 Before the EuroHack, you will have to compete for the debug queue:
 
+```
 salloc --partition=debug -N 1 --time=01:00:00
+```
 
 You may only single node jobs in the debug queue.
 
