@@ -112,7 +112,9 @@ You may only single node jobs in the debug queue.
 
 During the EuroHack we will have a special reservation `hackathon` on the machine which is only available to the our `hckXX` accounts. For development you should use only few processors, e.g., max. 4. You should therefore issue the following command which will give you 4 processors for up to 1 hour:
 
-salloc --reserv=TBD -N 4 --time=01:00:00
+```
+salloc --reservation=eurohack -N 4 --time=01:00:00
+```
 
 If you have a CSCS account, we encourage you to use it to avoid losing potentially valuable work at the end of EuroHack19.
 
@@ -135,7 +137,7 @@ srun -n 4 ./myexe1
 srun offers the flexibility to run multi-threaded distributed jobs, e.g., using both MPI and OpenMP. A common configuration (but by no means always the most efficient one!) is to run one MPI process per node, and 8 threads on the 12 cores of the Intel Haswell socket. E.g., for 4 processes each with 12 threads, you would use:
 
 ```
-salloc --reserv=TBD --nodes=4 --time=01:00:00
+salloc --reservation=eurohack --nodes=4 --time=01:00:00
 ```
 
 and you will then be given back your prompt.
