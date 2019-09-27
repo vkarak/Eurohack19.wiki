@@ -91,6 +91,26 @@ nvprof -i nvprof.nid03508.11812.0.0
 
 * Load the modulefiles
 * Compile and link your code with pgi and openacc
+
+# warning
+
+We noticed an issue with the Cray wrapper scripts (ftn, cc, CC) when compiling
+OpenACC codes for nvprof. A workaround is to set the right PATH at compilation time *before*
+loading PrgEnv-pgi:
+
+```
+export PATH=$CRAY_BINUTILS_BIN:$PATH
+```
+
+If not set, nvprof will display this message at runtime:
+
+```
+======== Profiling result:
+No kernels were profiled.
+No API activities were profiled.
+```
+
+
 * Add nvprof to your jobscript
 
 ```
@@ -112,23 +132,18 @@ nvprof -i nvprof.nid03508.11813.0.0
 * A typical report will look like:
 ```
 ======== Profiling result:
-No kernels were profiled.
-No API activities were profiled.
             Type  Time(%)      Time     Calls       Avg       Min       Max  Name
- OpenACC (excl):   46.70%  75.119ms         8  9.3899ms  4.7630us  48.873ms  acc_enter_data@density.hpp:68
-                   22.68%  36.487ms         4  9.1218ms  8.7652ms  10.113ms  acc_enter_data@density.hpp:84
-                   20.51%  32.986ms         8  4.1233ms  4.1250us  7.4431ms  acc_wait@density.hpp:84
-                    8.01%  12.880ms        12  1.0733ms  3.2630us  2.2892ms  acc_wait@density.hpp:68
-                    0.68%  1.0907ms         1  1.0907ms  1.0907ms  1.0907ms  acc_device_init@density.hpp:68
-                    0.47%  763.59us         4  190.90us  187.56us  192.88us  acc_wait@density.hpp:185
-                    0.23%  371.98us        56  6.6420us  3.3560us  23.428us  acc_enqueue_upload@density.hpp:68
-                    0.22%  352.62us        72  4.8970us  3.2370us  9.8350us  acc_enqueue_upload@density.hpp:84
-                    0.14%  228.41us         8  28.551us  3.8130us  56.605us  acc_wait@density.hpp:111
-                    0.08%  133.66us         4  33.414us  31.864us  36.421us  acc_exit_data@density.hpp:84
-                    0.08%  123.56us         8  15.444us  7.2310us  34.105us  acc_exit_data@density.hpp:68
-                    0.06%  91.815us        16  5.7380us  3.9610us  9.6590us  acc_enqueue_download@density.hpp:185
-                    0.04%  60.579us         4  15.144us  14.281us  16.032us  acc_enqueue_launch@density.hpp:84 
-                    (_ZN6sphexa3sph31computeMomentumAndEnergy_84_gpuId7SqPatchIdEEEvRKSt6vectorIiSaIiEERT0_)
+ GPU activities:   53.82%  63.027ms       156  404.02us     896ns  1.3470ms  [CUDA memcpy HtoD]
+                   22.65%  26.532ms         3  8.8439ms  8.7749ms  8.8983ms  
+                   void sphexa::sph::computeMomentumAndEnergyIADImpl_189_gpu<double, SqPatch<double>>(std::vector<int, std::allocator<int>> const &, double&)
+                   16.85%  19.740ms         3  6.5799ms  6.4749ms  6.7702ms  
+                    void sphexa::sph::computeIADImpl_58_gpu<double, SqPatch<double>>(std::vector<int, std::allocator<int>> const &, double&)
+                    6.10%  7.1390ms         3  2.3797ms  2.3748ms  2.3872ms  
+                    void sphexa::sph::computeDensity_74_gpu<double, SqPatch<double>>(std::vector<int, std::allocator<int>> const &, double&)
+                    0.58%  678.56us        39  17.398us  1.0240us  21.056us  [CUDA memcpy DtoH]
+      API calls:   57.07%  312.06ms         1  312.06ms  312.06ms  312.06ms  cuDevicePrimaryCtxRetain
+                   19.39%  106.03ms         1  106.03ms  106.03ms  106.03ms  cuDevicePrimaryCtxRelease
+                   etc...
 ```
 
 * Graphical report with nvvp (requires X11 or VNC or scp):
