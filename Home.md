@@ -13,7 +13,7 @@ The teams are expected to do an initial and a final short presentations during t
 ## Initial Presentation (Tue, Oct. 1)
 
 - Send (maximum) 1 paragraph abstract to SLACK general channel (we will use this to update the application descriptions here).
-- Presentation should be maximum 10 minutes total.
+- Presentation slot is 10 minutes total (make sure to allow for 1-2 minutes for Q&A).
 - 2-minute overview of the application (without mathematics!!)
 - GPU porting approach.
 - Current status: obstacles you encountered, lessons that you would like to share.
