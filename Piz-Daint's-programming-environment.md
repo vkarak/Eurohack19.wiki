@@ -233,3 +233,18 @@ module load craype-accel-nvidia60
 export LD_LIBRARY_PATH=$CRAY_LD_LIBRARY_PATH:$LD_LIBRARY_PATH
 ```
 
+# PGI/19.9
+
+This should let you use the pre-release version of pgi on Piz Daint:
+
+```
+module load daint-gpu
+module unload PrgEnv-cray
+module load PrgEnv-pgi
+module load cdt/19.08
+module unload pgi
+module load PGI/19.9.0
+module load craype-accel-nvidia60
+export LD_LIBRARY_PATH=$CRAY_LD_LIBRARY_PATH:$LD_LIBRARY_PATH
+```
+
