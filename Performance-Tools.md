@@ -7,7 +7,7 @@ Several tools are available on Piz Daint:
 
 # Nvidia nsight systems
 
-* NVIDIA® Nsight™ Systems is a system-wide performance analysis tol.
+* NVIDIA® Nsight™ Systems is a system-wide performance analysis tool.
 
 To use nsight on _Piz Daint_, load the modulefile:
 
