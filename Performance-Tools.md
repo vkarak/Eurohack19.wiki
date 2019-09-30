@@ -1,6 +1,7 @@
 Several tools are available on Piz Daint:
 
 https://developer.nvidia.com/gameworksdownload#?dn=nsight-systems-2019-5
+
 [//]: # (This is a comment nsight)
 
 <details><summary>Nvidia nsight</summary>
@@ -26,6 +27,9 @@ https://developer.nvidia.com/gameworksdownload#?dn=nsight-systems-2019-5
 For further information check the documentation: 
 
 * [dev.nvidia.com](https://developer.nvidia.com/nsight-systems)
+
+</p>
+</details>
 
 [//]: # (This is a comment NVPROF)
 
