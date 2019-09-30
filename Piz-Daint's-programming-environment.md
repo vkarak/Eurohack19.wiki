@@ -212,6 +212,21 @@ export OMP_NUM_THREADS=12
 
 srun -n 4 -c 12 ./ompexe1
 ```
+### Multiple MPI tasks sharing the GPU
+
+If you have multiple MPI ranks running on the same node and you want them to share the GPU, make sure to export the following variable in your run script:
+
+```bash
+export CRAY_CUDA_MPS=1
+```
+
+### Using GPU Direct
+
+Cray's MPICH implementation supports GPU Direct, which eliminates the need to copy the data of the GPU before sending it over. You can pass GPU pointers directly to the MPI calls. To achieve that, you need to set the following variable in your run script:
+
+```bash
+export MPICH_RDMA_ENABLED_CUDA=1
+```
 
 # Further resources
 
