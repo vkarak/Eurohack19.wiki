@@ -1,5 +1,32 @@
 Several tools are available on Piz Daint:
 
+https://developer.nvidia.com/gameworksdownload#?dn=nsight-systems-2019-5
+[//]: # (This is a comment nsight)
+
+<details><summary>Nvidia nsight</summary>
+<p>
+
+# Nvidia nsight systems
+
+* NVIDIA® Nsight™ Systems is a system-wide performance analysis tol.
+
+To use nsight on _Piz Daint_, load the modulefile:
+
+```c
+module load daint-gpu
+module load nvidia-nsight-systems  #  this will load version 2019.5.1
+```
+
+You may want to install the client on your laptop from:
+
+```
+https://developer.nvidia.com/gameworksdownload#?dn=nsight-systems-2019-5
+```
+
+For further information check the documentation: 
+
+* [dev.nvidia.com](https://developer.nvidia.com/nsight-systems)
+
 [//]: # (This is a comment NVPROF)
 
 <details><summary>Nvidia nvprof</summary>
