@@ -29,6 +29,7 @@ ddt -v
 
 For further information check the documentation: 
 
+* [download](https://developer.arm.com/tools-and-software/server-and-hpc/arm-architecture-tools/downloads/download-arm-forge)
 * [user.cscs.ch](https://user.cscs.ch/computing/analysis/)
 * [eurohack18](https://github.com/fomics/EuroHack18/blob/master/debugGPUCodesDaint.pdf)
 
@@ -63,4 +64,41 @@ start debugging your cuda code:
 </p>
 </details>
 
+
+
+[//]: # (--- DDT OPENACC)
+
+<details><summary>ddt with mpi+openacc</summary>
+<p>
+
+* Install the client on your laptop
+* Load the modulefiles
+
+```
+module load daint-gpu
+module unload PrgEnv-cray
+module load PrgEnv-pgi
+module load craype-accel-nvidia60
+module load ddt/19.1.3-Suse-12.0
+module unload cudatoolkit
+module load cudatoolkit/9.2.148_3.19-6.0.7.1_2.1__g3d9acc8
+export CRAYPE_LINK_TYPE=dynamic
+export OMP_NUM_THREADS=1
+export ALLINEA_FORCE_CUDA_VERSION=9.2
+export PATH=/opt/cray/pe/cce/8.7.3/binutils/x86_64/bin:$PATH
+
+CC -std=c++14 -g -O1 -acc -ta=tesla:cc60,debug sqpatch.cpp
+```
+
+* Compile and link your code with cuda: `CC -g`
+* Add ddt to your jobscript
+
+```
+ddt --connect srun ./exe
+```
+
+![ddtopenacc](https://raw.githubusercontent.com/wiki/vkarak/Eurohack19/debug/img/ddt_openacc.png)
+
+</p>
+</details>
 
