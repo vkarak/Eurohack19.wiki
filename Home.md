@@ -70,13 +70,7 @@ Our application forecasts the weather. It features both a global and a regional 
 
 ## Octo-Tiger
 
-Octo-Tiger evolves the equations of self-gravitating hydrodynamic
-fluids using a fully three dimensional AMR grid. It is tailored to the
-modeling of interacting binary star systems. Octo-Tiger is able to provide much higher
-resolution than the SPH codes typically used to study binary star
-systems. We expect, once it is fully optimized and once we add
-additional physics, that it will become the finite volume code of choice
-for modeling interacting binary systems in the Newtonian limit.
+Octo-Tiger evolves the equations of self-gravitating hydrodynamic fluids using a fully three dimensional AMR grid. It is tailored to the modeling of interacting binary star systems. Octo-Tiger is able to provide much higher resolution than the SPH codes typically used to study binary star systems. We expect, once it is fully optimized and once we add additional physics, that it will become the finite volume code of choice for modeling interacting binary systems in the Newtonian limit.
 
 - Final presentation [[pdf]()]
 
