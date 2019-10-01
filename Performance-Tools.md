@@ -14,6 +14,12 @@ To use nsight on _Piz Daint_, load the modulefile:
 ```c
 module load daint-gpu
 module load nvidia-nsight-systems  #  this will load version 2019.5.1
+
+nsys -v
+    NVIDIA Nsight Systems version 2019.5.1.58-5e791f0
+
+which nsys
+    /apps/daint/UES/jenkins/6.0.UP07/gpu/easybuild/tools/software/nvidia-nsight-systems/2019.5.1/bin/nsys
 ```
 
 You may want to install the client on your laptop from:
@@ -26,8 +32,214 @@ For further information check the documentation:
 
 * [dev.nvidia.com](https://developer.nvidia.com/nsight-systems)
 
+or read further:
+
+[//]: # (--- NSYS CUDA)
+
+<details><summary>nsys with mpi+cuda</summary>
+<p>
+
+* Load the modulefiles
+
+```
+module load daint-gpu
+module unload PrgEnv-cray
+module load PrgEnv-gnu
+module load craype-accel-nvidia60
+module load nvidia-nsight-systems/2019.5.1
+```
+
+* Compile and link your code with cuda
+* Add nsys to your jobscript
+
+```
+srun -n 2 \
+nsys profile --force-overwrite=true \
+-o %h.%q{SLURM_NODEID}.%q{SLURM_PROCID}.qdstrm \
+--trace=cuda,mpi,nvtx --mpi-impl=mpich \
+--stats=true --delay=2 ./exe
+```
+
+nsys will generate 1 output file per mpi rank:
+
+```
+nid02006.0.0.qdrep
+nid02007.1.1.qdrep
+```
+
+* A typical text report (`--stats=true`) will look like:
+
+```
+CUDA Kernel Statistics (nanoseconds)
+
+Time(%)      Total Time   Instances         Average         Minimum         Maximum  Name
+
+-------  --------------  ----------  --------------  --------------  --------------  -------------------------------------------------------------
+-------------------
+   49.0       107152611          88       1217643.3         1167541         1268020  density
+
+   31.4        68693840          22       3122447.3         3092163         3160322  computeMomentumAndEnergyIAD
+
+   19.5        42635403          22       1937972.9         1839759         2163115  computeIAD
+
+
+CUDA Memory Operation Statistics (nanoseconds)
+
+Time(%)      Total Time  Operations         Average         Minimum         Maximum  Name
+
+-------  --------------  ----------  --------------  --------------  --------------  -------------------------------------------------------------
+-------------------
+   98.9       135778347        1078        125953.9             896        15181550  [CUDA memcpy HtoD]
+
+    1.1         1502834         308          4879.3            1760            7776  [CUDA memcpy DtoH]
+
+
+CUDA Memory Operation Statistics (KiB)
+
+            Total      Operations            Average            Minimum            Maximum  Name
+
+-----------------  --------------  -----------------  -----------------  -----------------  ------------------------------------------------------
+--------------------------
+        1383253.0            1078             1283.2              0.055            20312.0  [CUDA memcpy HtoD]
+
+          15125.0             308               49.1             15.625               62.0  [CUDA memcpy DtoH]
+etc...
+```
+
+* Transfer the files to your laptop and open them in the client to get a graphical report:
+
+![Nsight Systems Cuda](https://raw.githubusercontent.com/wiki/vkarak/Eurohack19/perf/img/nsys_cuda.png)
+
 </p>
 </details>
+
+
+
+[//]: # (--- NSYS OPENACC)
+
+<details><summary>nsys with mpi+openacc</summary>
+<p>
+
+* Load the modulefiles
+
+```
+module load daint-gpu
+module unload PrgEnv-cray
+module load PrgEnv-pgi
+module load craype-accel-nvidia60
+module load nvidia-nsight-systems/2019.5.1
+```
+
+* Compile and link your code with openacc
+
+## warning
+
+We noticed an issue with the Cray wrapper scripts (ftn, cc, CC) when compiling
+OpenACC codes for nvprof. A workaround is to set the right PATH at compilation time *before*
+loading PrgEnv-pgi:
+
+```
+export PATH=$CRAY_BINUTILS_BIN:$PATH
+```
+
+If not set, nvprof will display this message at runtime:
+
+```
+======== Profiling result:
+No kernels were profiled.
+No API activities were profiled.
+```
+
+* Add nsys to your jobscript
+
+```
+srun -n 2 \
+nsys profile --force-overwrite=true \
+-o %h.%q{SLURM_NODEID}.%q{SLURM_PROCID}.qdstrm \
+--trace=openacc,mpi,nvtx --mpi-impl=mpich \
+--stats=true --delay=2 ./exe
+```
+
+nsys will generate 1 output file per mpi rank:
+
+```
+nid02010.0.0.qdrep
+nid02011.1.1.qdrep
+```
+
+* A typical text report (`--stats=true`) will look like:
+
+```
+Generating CUDA API Statistics...
+CUDA API Statistics (nanoseconds)
+
+Time(%)      Total Time       Calls         Average         Minimum         Maximum  Name
+
+-------  --------------  ----------  --------------  --------------  --------------  -------------------------------------------------------------
+-------------------
+   85.5       175270396         273        642016.1            1794        11153499  cuStreamSynchronize
+
+    9.1        18642361           1      18642361.0        18642361        18642361  cuMemFreeHost
+
+    2.8         5791079         903          6413.2            4250           44709  cuMemcpyHtoDAsync_v2
+
+    1.2         2497245          63         39638.8           11233         1699528  cuLaunchKernel
+
+    0.7         1357685         273          4973.2            3433           19312  cuMemcpyDtoHAsync_v2
+
+    0.4          746224         399          1870.2            1232           15760  cuEventSynchronize
+
+    0.3          620821         400          1552.1            1107           16844  cuEventRecord
+
+    0.0            2125           1          2125.0            2125            2125  cuEventCreate
+
+
+Generating CUDA Kernel Statistics...
+
+Generating CUDA Memory Operation Statistics...
+CUDA Kernel Statistics (nanoseconds)
+
+Time(%)      Total Time   Instances         Average         Minimum         Maximum  Name
+
+-------  --------------  ----------  --------------  --------------  --------------  -------------------------------------------------------------
+-------------------
+   49.5        42597382          21       2028446.8         2024873         2031945  computeMomentumAndEnergyIADImpl_189_gpu
+
+   37.0        31846715          21       1516510.2         1512559         1519919  computeIADImpl_58_gpu
+
+   13.5        11639164          21        554245.9          551514          556569  computeDensity_74_gpu
+
+
+CUDA Memory Operation Statistics (nanoseconds)
+
+Time(%)      Total Time  Operations         Average         Minimum         Maximum  Name
+
+-------  --------------  ----------  --------------  --------------  --------------  -------------------------------------------------------------
+-------------------
+   98.7       109746976         903        121536.0             864         1345969  [CUDA memcpy HtoD]
+
+    1.3         1389679         273          5090.4            1024           11840  [CUDA memcpy DtoH]
+
+
+CUDA Memory Operation Statistics (KiB)
+
+            Total      Operations            Average            Minimum            Maximum  Name
+
+-----------------  --------------  -----------------  -----------------  -----------------  ------------------------------------------------------
+--------------------------
+        1320377.0             903             1462.2              0.008            16384.0  [CUDA memcpy HtoD]
+
+          14439.0             273               52.9              0.055               62.0  [CUDA memcpy DtoH]
+etc...
+```
+
+* Transfer the files to your laptop and open them in the client to get a graphical report:
+
+![Nsight Systems Cuda](https://raw.githubusercontent.com/wiki/vkarak/Eurohack19/perf/img/nsys_openacc.png)
+
+</p>
+</details>
+
 
 [//]: # (This is a comment NVPROF)
 
@@ -72,7 +284,9 @@ srun nvprof \
   -o nvprof.%h.%p.%q{SLURM_NODEID}.%q{SLURM_PROCID} \
   ./exe 2>&1
 ```
-nvprof will generate 1 output file per mpi rank:
+
+* nvprof will generate 1 output file per mpi rank:
+
 ```
 nvprof.nid03508.11812.0.0
 nvprof.nid03509.7667.1.1
