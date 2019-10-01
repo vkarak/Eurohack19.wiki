@@ -52,7 +52,7 @@ The code simulates the immune system of the brain during the course of Alzheimer
 
 ## deal-on-gpu
 
-Our group is active on high-order matrix-free finite element methods. We are especially interested in applications in computational fluid dynamics with incompressible flows. For this model, splitting methods are state-of-the-art time integrators. Run times are dominated by solving a pressure Poisson equation and some Helmholtz-like equation in the velocity. For the former, a mix of arithmetic and communication latency are usually the bottlenecks, and while the later is usually memory-bandwidth limited. The solver is based on the deal.II finite element library.
+deal.II is a general purpose finite element library that helps solve a broad range of partial differential equations. In this hackathon, we are basically focussing on a mini-app solving the Poisson’s equation that arises in study of fluid mechanics and plasma physics. We hope to improve our GPU port here with the matrix-free linear systems solvers, more specifically, a custom implementation of preconditioned conjugate gradients.
 
 - Final presentation [[pdf]()]
 
@@ -64,7 +64,9 @@ Nek5000 is an open-source code for the simulation of incompressible flow, includ
 
 ## Météo-France
 
-Our application forecasts the weather. It features both a global and a regional model sharing the same dynamical core and the same physical parameterizations when possible. This software is used by many operational centers in Europe and northern Africa, including ECMWF where it is labeled as IFS, and Météo-France where the global model is known as ARPEGE and the regional model is named AROME.
+
+Our application forecasts weather. Its code is quite old, very large and changes quickly. We are currently investigating the economic profit we can get by porting our application to GPUs, and the changes we need to make in order to have our code running on GPUs. We do that by extracting standalone test cases from our code, porting them to GPUs and try to compare the TCO of CPU based and GPU based solutions for this test cases. This approach also gives us the opportunity to understand how we should proceed for porting our whole application.
+
 
 - Final presentation [[pdf]()]
 
