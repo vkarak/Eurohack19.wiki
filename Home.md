@@ -94,10 +94,10 @@ ICON-A is a general circulation model which includes a non-hydrostatic dynamical
 
 ## Utopia
 
-Parallel non-linear multilevel solution strategies for finite elements.
-The library Utopia runs on CPU and partially on GPU.
-The current CPU implementation has been tested up to 4046 process on CSCS' Piz Daint.
-Our MFRMTR algorithm for our benchmark problem for the Hackathon has been tested with up to 320 processes
+Utopia is a C++ library for parallel non-linear multilevel solution strategies.
+Utopia combines advantages of high-level programming interfaces with the advantages of domain specific languages by means of expression-templates.
+On the one hand, it allows using high-level abstractions while providing access to the native low-level data-structures. On the other hand, it facilitates expressing complex numerical procedures by means of few lines of code.
+This is achieved by separating the model from the computation, thus allowing us to keep the implementation details hidden from the code of applications such as non-linear solution algorithms and finite element assembly. At Eurohack-2019 we aim at porting the Recursive-multilevel-trust-region method (RMTR) to GPGPU architectures using Kokkos and Tpetra.
 
 - Final presentation [[pdf]()]
 
