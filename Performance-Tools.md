@@ -2,10 +2,10 @@ Several tools are available on Piz Daint:
 
 [//]: # (This is a comment nsight)
 
+# Nvidia nsight systems
+
 <details><summary>Nvidia nsight</summary>
 <p>
-
-# Nvidia nsight systems
 
 * NVIDIA® Nsight™ Systems is a system-wide performance analysis tool.
 
@@ -74,8 +74,7 @@ CUDA Kernel Statistics (nanoseconds)
 
 Time(%)      Total Time   Instances         Average         Minimum         Maximum  Name
 
--------  --------------  ----------  --------------  --------------  --------------  -------------------------------------------------------------
--------------------
+-------  --------------  ----------  --------------  --------------  --------------
    49.0       107152611          88       1217643.3         1167541         1268020  density
 
    31.4        68693840          22       3122447.3         3092163         3160322  computeMomentumAndEnergyIAD
@@ -87,8 +86,7 @@ CUDA Memory Operation Statistics (nanoseconds)
 
 Time(%)      Total Time  Operations         Average         Minimum         Maximum  Name
 
--------  --------------  ----------  --------------  --------------  --------------  -------------------------------------------------------------
--------------------
+-------  --------------  ----------  --------------  --------------  --------------
    98.9       135778347        1078        125953.9             896        15181550  [CUDA memcpy HtoD]
 
     1.1         1502834         308          4879.3            1760            7776  [CUDA memcpy DtoH]
@@ -98,8 +96,7 @@ CUDA Memory Operation Statistics (KiB)
 
             Total      Operations            Average            Minimum            Maximum  Name
 
------------------  --------------  -----------------  -----------------  -----------------  ------------------------------------------------------
---------------------------
+-----------------  --------------  -----------------  -----------------  -----------------
         1383253.0            1078             1283.2              0.055            20312.0  [CUDA memcpy HtoD]
 
           15125.0             308               49.1             15.625               62.0  [CUDA memcpy DtoH]
@@ -112,8 +109,6 @@ etc...
 
 </p>
 </details>
-
-
 
 [//]: # (--- NSYS OPENACC)
 
@@ -134,20 +129,11 @@ module load nvidia-nsight-systems/2019.5.1
 
 ## warning
 
-We noticed an issue with the Cray wrapper scripts (ftn, cc, CC) when compiling
-OpenACC codes for nvprof. A workaround is to set the right PATH at compilation time *before*
+We noticed an issue with the Cray wrapper scripts (ftn, cc, CC) when compiling OpenACC codes. A workaround is to set the right PATH at compilation time *before*
 loading PrgEnv-pgi:
 
 ```
 export PATH=$CRAY_BINUTILS_BIN:$PATH
-```
-
-If not set, nvprof will display this message at runtime:
-
-```
-======== Profiling result:
-No kernels were profiled.
-No API activities were profiled.
 ```
 
 * Add nsys to your jobscript
@@ -240,13 +226,15 @@ etc...
 </p>
 </details>
 
+</p>
+</details>
 
 [//]: # (This is a comment NVPROF)
 
+# Nvidia nvprof
+
 <details><summary>Nvidia nvprof</summary>
 <p>
-
-# Nvidia nvprof
 
 * NVIDIA nvprof is CUDA standard performance tool. 
 
