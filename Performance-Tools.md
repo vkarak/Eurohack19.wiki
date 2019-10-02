@@ -580,10 +580,10 @@ scorep-info config-vars --full
 
 [//]: # (--- VAMPIR OPENACC+MPI)
 
-<details><summary>Score-P/Vampir with mpi+cuda</summary>
+<details><summary>Score-P/Vampir with mpi+openacc</summary>
 <p>
 
-To use Score-P with your cuda code on _Piz Daint_:
+To use Score-P with your openacc code on _Piz Daint_:
 * Load the modulefiles (_Score-P/6.0-CrayPGI-19.eurohack_)
 * Compile and link your code with the tool (use scorep-CC instead of the CC Cray compiler wrapper)
 * Add the following variables to your jobscript:
