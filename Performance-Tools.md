@@ -549,7 +549,7 @@ For further information check the documentation:
 
 or read further:
 
-[//]: # (--- NVPROF CUDA+MPI)
+[//]: # (--- VAMPIR CUDA+MPI)
 
 <details><summary>Score-P/Vampir with mpi+cuda</summary>
 <p>
@@ -574,6 +574,37 @@ scorep-info config-vars --full
 * Graphical report with vampir (requires X11 or VNC or scp):
 
 ![Getting Started](https://raw.githubusercontent.com/wiki/vkarak/Eurohack19/perf/img/vampir_cuda.png)
+
+</p></details>
+
+
+[//]: # (--- VAMPIR OPENACC+MPI)
+
+<details><summary>Score-P/Vampir with mpi+cuda</summary>
+<p>
+
+To use Score-P with your cuda code on _Piz Daint_:
+* Load the modulefiles (_Score-P/6.0-CrayPGI-19.eurohack_)
+* Compile and link your code with the tool (use scorep-CC instead of the CC Cray compiler wrapper)
+* Add the following variables to your jobscript:
+
+```
+export SCOREP_WRAPPER_INSTRUMENTER_FLAGS="--mpp=mpi --openacc"
+export SCOREP_OPENACC_ENABLE=yes
+export SCOREP_ENABLE_PROFILING=false
+export SCOREP_ENABLE_TRACING=true
+export SCOREP_TOTAL_MEMORY=1GB
+```
+
+More details with:
+
+```
+scorep-info config-vars --full 
+```
+
+* Graphical report with vampir (requires X11 or VNC or scp):
+
+![Getting Started](https://raw.githubusercontent.com/wiki/vkarak/Eurohack19/perf/img/vampir_openacc.png)
 
 </p></details>
 
