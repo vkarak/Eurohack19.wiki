@@ -54,13 +54,13 @@ The code simulates the immune system of the brain during the course of Alzheimer
 
 deal.II is a general purpose finite element library that helps solve a broad range of partial differential equations. In this hackathon, we are basically focussing on a mini-app solving the Poisson’s equation that arises in study of fluid mechanics and plasma physics. We hope to improve our GPU port here with the matrix-free linear systems solvers, more specifically, a custom implementation of preconditioned conjugate gradients.
 
-- Final presentation [[pdf]()]
+- Final presentation [[pdf](presentations/deal-on-gpu.pdf)]
 
 ## KTH-Nek5000
 
 Nek5000 is an open-source code for the simulation of incompressible flow, including low-Mach number approximation. Nek5000 is widely used in a broad range of applications, including the study of thermal hydraulics in nuclear reactor cores, the modeling of ocean currents and the simulation of combustion in mechanical engines.
 
-- Final presentation [[pdf]()]
+- Final presentation [[pdf](presentations/kth-nek5000.pdf)]
 
 ## Météo-France
 
@@ -68,25 +68,25 @@ Nek5000 is an open-source code for the simulation of incompressible flow, includ
 Our application forecasts weather. Its code is quite old, very large and changes quickly. We are currently investigating the economic profit we can get by porting our application to GPUs, and the changes we need to make in order to have our code running on GPUs. We do that by extracting standalone test cases from our code, porting them to GPUs and try to compare the TCO of CPU based and GPU based solutions for this test cases. This approach also gives us the opportunity to understand how we should proceed for porting our whole application.
 
 
-- Final presentation [[pdf]()]
+- Final presentation [[pdf](presentations/meteo-france.pdf)]
 
 ## Octo-Tiger
 
 Octo-Tiger evolves the equations of self-gravitating hydrodynamic fluids using a fully three dimensional AMR grid. It is tailored to the modeling of interacting binary star systems. Octo-Tiger is able to provide much higher resolution than the SPH codes typically used to study binary star systems. We expect, once it is fully optimized and once we add additional physics, that it will become the finite volume code of choice for modeling interacting binary systems in the Newtonian limit.
 
-- Final presentation [[pdf]()]
+- Final presentation [[pdf](presentations/octo-tiger.pdf)]
 
 ## Octopus
 
 Octopus is a pseudopotential real-space package aimed at the simulation of the electron-ion dynamics of one-, two-, and three-dimensional systems subject to time-dependent electromagnetic fields. The program is based on time-dependent density-functional theory (TDDFT) in the Kohn-Sham scheme. All quantities are expanded in a regular mesh in real space, and the simulations are performed in real time. The program has been successfully used to calculate linear and non-linear absorption spectra, harmonic spectra, laser induced fragmentation, etc. of a variety of systems, including solids.
 
-- Final presentation [[pdf]()]
+- Final presentation [[pdf](presentations/octopus.pdf)]
 
 ## The ICONics
 
 ICON-A is a general circulation model which includes a non-hydrostatic dynamical core (i.e., solver of the fully compressible 3D Euler equations) and numerous physical parameterizations (radiation, turbulence, graupel microphysics, and a land parameterization scheme).
 
-- Final presentation [[pdf]()]
+- Final presentation [[pdf](presentations/the-iconics.pdf)]
 
 ## Utopia
 
@@ -95,12 +95,12 @@ Utopia combines advantages of high-level programming interfaces with the advanta
 On the one hand, it allows using high-level abstractions while providing access to the native low-level data-structures. On the other hand, it facilitates expressing complex numerical procedures by means of few lines of code.
 This is achieved by separating the model from the computation, thus allowing us to keep the implementation details hidden from the code of applications such as non-linear solution algorithms and finite element assembly. At Eurohack-2019 we aim at porting the Recursive-multilevel-trust-region method (RMTR) to GPGPU architectures using Kokkos and Tpetra.
 
-- Final presentation [[pdf]()]
+- Final presentation [[pdf](presentations/utopia.pdf)]
 
 ## VeloxChem
 
 VeloxChem encompasses response theory simulations of general linear(one-photon) electronic spectroscopies at the level of Hartree-Fock and Kohn-Sham DFTemploying standard localized Gaussian basis sets ranging up to angular momentum l=4 (g-functions). In the case of DFT, a set of standard exchange--correlation functionals are provided inthe categories of pure, GGA, hybrid, long-range corrected, and short-range corrected.
 
-- Final presentation [[pdf]()]
+- Final presentation [[pdf](presentations/veloxchem.pdf)]
 
 # Group Photo
