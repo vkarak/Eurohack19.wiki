@@ -48,7 +48,7 @@ Suggested content for final presentation:
 
 The code simulates the immune system of the brain during the course of Alzheimer's disease. It uses an equation-based model for simulating the interaction among multiple aspects of the brain, including the neural activity, brain immune system, and the fibrillization and propagation of prion-like proteins. The method comprises a set of partial differential equations with the boundary and initial conditions taken from MRI data. The current version of the code is able to model immune cell chemotaxis, diffusion of macromolecules in the brain, and the neuronal death.
 
-- Final presentation [[pdf]()]
+- Final presentation [[pdf](presentations/braimmu.pdf)]
 
 ## deal-on-gpu
 
