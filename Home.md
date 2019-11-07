@@ -104,3 +104,5 @@ VeloxChem encompasses response theory simulations of general linear(one-photon) 
 - Final presentation [[pdf](presentations/veloxchem.pdf)]
 
 # Group Photo
+
+![](files/CSCS-EUROHACK-2019-110.jpg)
